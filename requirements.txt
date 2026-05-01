@@ -1,0 +1,8 @@
+kafka-python
+pyspark
+transformers
+torch
+streamlit
+pandas
+datasets
+scikit-learn

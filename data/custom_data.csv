@@ -1,0 +1,45 @@
+text,label
+Fire in building sector 5,Fire Emergency
+Huge fire outbreak in warehouse,Fire Emergency
+Smoke seen from apartment kitchen,Fire Emergency
+Forest fire spreading rapidly,Fire Emergency
+Gas leak causing fire hazard,Fire Emergency
+
+Major accident on highway,Traffic Accident
+Car crash near signal,Traffic Accident
+Truck collided with bike,Traffic Accident
+Multiple vehicle collision reported,Traffic Accident
+Bus accident with injuries,Traffic Accident
+
+Person unconscious needs help,Medical Emergency
+Heart attack reported in office,Medical Emergency
+Child injured needs ambulance,Medical Emergency
+Elderly person collapsed,Medical Emergency
+Severe bleeding after fall,Medical Emergency
+
+Robbery reported downtown,Crime
+Bank robbery in progress,Crime
+Chain snatching incident,Crime
+Burglary attempt in house,Crime
+Suspicious activity reported,Crime
+
+Traffic is normal today,Non-Emergency
+No issues in the area,Non-Emergency
+Weather is clear and calm,Non-Emergency
+Daily commute running smoothly,Non-Emergency
+All systems functioning normally,Non-Emergency
+Weather is clear today,Non-Emergency
+No incidents reported in the area,Non-Emergency
+Routine patrol ongoing,Non-Emergency
+Traffic flowing smoothly,Non-Emergency
+Normal day with no emergencies,Non-Emergency
+All services operating normally,Non-Emergency
+No fire or accident reported,Non-Emergency
+Area is safe and calm,Non-Emergency
+Regular maintenance work going on,Non-Emergency
+No unusual activity detected,Non-Emergency
+Everything is under control,Non-Emergency
+No emergency situation detected,Non-Emergency
+Area operating normally,Non-Emergency
+Routine check completed,Non-Emergency
+All systems functioning normally,Non-Emergency
